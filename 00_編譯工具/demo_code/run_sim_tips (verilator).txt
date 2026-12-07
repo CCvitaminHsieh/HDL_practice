@@ -1,0 +1,3 @@
+verilator --binary --timing --trace -Wall -j 4 sync_cnt.v tb_sync_cnt.v
+./obj_dir/Vsync_cnt 2>&1 | tee sim_out.txt
+ls -lh sim_out.vcd sim_out.txt

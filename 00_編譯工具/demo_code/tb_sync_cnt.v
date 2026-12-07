@@ -22,7 +22,15 @@ module tb_sync_cnt;
     always begin
         #10 clk = ~clk;
     end
-
+    // Print result
+    always @(posedge clk) begin
+	    if (!reset) begin
+		// 視你的 reset 極性調整（若為 active-high reset 則用 if (reset)）
+		$display("[%0t] reset=%b out=%0d", $time, reset, out);
+	    end else begin
+		$display("[%0t] out=%0d", $time, out);
+	    end
+	end
     // 4. Test Stimulus and VCD Generation
     initial begin
         // Initialize VCD dump for iverilog
@@ -42,7 +50,7 @@ module tb_sync_cnt;
 
         // Apply Reset again to test sync/async behavior
         reset = 1;
-        #20;
+        #2000;
         reset = 0;
 
         // Run a bit longer then finish

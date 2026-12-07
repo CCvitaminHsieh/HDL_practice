@@ -1,0 +1,141 @@
+[10] out=0
+[30] reset=0 out=0
+[50] reset=0 out=1
+[70] reset=0 out=2
+[90] reset=0 out=3
+[110] reset=0 out=4
+[130] reset=0 out=5
+[150] reset=0 out=6
+[170] reset=0 out=7
+[190] reset=0 out=8
+[210] reset=0 out=9
+[230] reset=0 out=10
+[250] reset=0 out=11
+[270] reset=0 out=12
+[290] reset=0 out=13
+[310] reset=0 out=14
+[330] reset=0 out=15
+[350] reset=0 out=16
+[370] reset=0 out=17
+[390] reset=0 out=18
+[410] reset=0 out=19
+[430] reset=0 out=20
+[450] reset=0 out=21
+[470] reset=0 out=22
+[490] reset=0 out=23
+[510] reset=0 out=24
+[530] out=25
+[550] out=0
+[570] out=0
+[590] out=0
+[610] out=0
+[630] out=0
+[650] out=0
+[670] out=0
+[690] out=0
+[710] out=0
+[730] out=0
+[750] out=0
+[770] out=0
+[790] out=0
+[810] out=0
+[830] out=0
+[850] out=0
+[870] out=0
+[890] out=0
+[910] out=0
+[930] out=0
+[950] out=0
+[970] out=0
+[990] out=0
+[1010] out=0
+[1030] out=0
+[1050] out=0
+[1070] out=0
+[1090] out=0
+[1110] out=0
+[1130] out=0
+[1150] out=0
+[1170] out=0
+[1190] out=0
+[1210] out=0
+[1230] out=0
+[1250] out=0
+[1270] out=0
+[1290] out=0
+[1310] out=0
+[1330] out=0
+[1350] out=0
+[1370] out=0
+[1390] out=0
+[1410] out=0
+[1430] out=0
+[1450] out=0
+[1470] out=0
+[1490] out=0
+[1510] out=0
+[1530] out=0
+[1550] out=0
+[1570] out=0
+[1590] out=0
+[1610] out=0
+[1630] out=0
+[1650] out=0
+[1670] out=0
+[1690] out=0
+[1710] out=0
+[1730] out=0
+[1750] out=0
+[1770] out=0
+[1790] out=0
+[1810] out=0
+[1830] out=0
+[1850] out=0
+[1870] out=0
+[1890] out=0
+[1910] out=0
+[1930] out=0
+[1950] out=0
+[1970] out=0
+[1990] out=0
+[2010] out=0
+[2030] out=0
+[2050] out=0
+[2070] out=0
+[2090] out=0
+[2110] out=0
+[2130] out=0
+[2150] out=0
+[2170] out=0
+[2190] out=0
+[2210] out=0
+[2230] out=0
+[2250] out=0
+[2270] out=0
+[2290] out=0
+[2310] out=0
+[2330] out=0
+[2350] out=0
+[2370] out=0
+[2390] out=0
+[2410] out=0
+[2430] out=0
+[2450] out=0
+[2470] out=0
+[2490] out=0
+[2510] out=0
+[2530] reset=0 out=0
+[2550] reset=0 out=1
+[2570] reset=0 out=2
+[2590] reset=0 out=3
+[2610] reset=0 out=4
+[2630] reset=0 out=5
+[2650] reset=0 out=6
+[2670] reset=0 out=7
+[2690] reset=0 out=8
+[2710] reset=0 out=9
+Simulation finished.
+- tb_sync_cnt.v:59: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.054 2026-11-01
+- Verilator: $finish at 3us; walltime 0.001 s; speed 3.421 ms/s
+- Verilator: cpu 0.001 s on 1 threads; allocated 4 MB
