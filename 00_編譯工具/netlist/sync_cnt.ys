@@ -1,4 +1,0 @@
-read_verilog -sv -formal -overwrite "/home/hachimi/Desktop/GitHub/HDL_practice/00_編譯工具/demo_code/sync_cnt.v"
-hierarchy -check -top sync_cnt
-design -reset-vlog; proc; opt_clean;
-write_json "/home/hachimi/Desktop/GitHub/HDL_practice/00_編譯工具/netlist/sync_cnt.json"
