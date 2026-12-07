@@ -1,0 +1,13 @@
+# Verilator simulation
+verilator --binary --timing --trace -Wall sync_cnt.v tb_sync_cnt.v
+./obj_dir/Vsync_cnt 2>&1 | tee sim_out.txt
+ls -lh sim_out.vcd sim_out.txt
+surfer sim_out.vcd
+
+# Yosys Synthesize
+yosys -p "read_verilog -sv sync_cnt.v; hierarchy -check -top sync_cnt; proc; opt; fsm; opt; memory; opt; wreduce; opt; techmap; opt; write_json sync_cnt_netlist.json"
+
+# After synth, get netlist
+ls -lh sync_cnt_netlist.json
+netlistsvg sync_cnt_netlist.json -o sync_cnt.svg
+
