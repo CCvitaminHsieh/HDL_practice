@@ -1,0 +1,2 @@
+# run customized makefile
+make -f makefile_std
