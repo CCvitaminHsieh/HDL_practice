@@ -1,0 +1,50 @@
+SHELL := /bin/bash
+
+TOP        ?= pipeline
+RTL_SRC    ?= $(TOP).v
+TB_SRC     ?= tb_$(TOP).v
+
+IVERILOG   ?= iverilog
+VVP        ?= vvp
+FLAGS      ?= -g2012
+
+SIM_BIN    := sim.vvp
+LOG_FILE   := sim_out.txt
+VCD_FILE   ?= sim_out.vcd
+
+SURFER     ?= surfer
+GTKWAVE    ?= gtkwave
+
+.PHONY: all build sim wave clean distclean help
+
+all: sim
+
+build: $(SIM_BIN)
+
+$(SIM_BIN): $(RTL_SRC) $(TB_SRC)
+	$(IVERILOG) $(FLAGS) -s tb_$(TOP) -o $(SIM_BIN) $(RTL_SRC) $(TB_SRC)
+
+sim: build
+	$(VVP) $(SIM_BIN) 2>&1 | tee $(LOG_FILE)
+
+wave: sim
+	@if command -v $(SURFER) >/dev/null 2>&1 || [ -x "$(SURFER)" ]; then \
+		$(SURFER) $(VCD_FILE) & \
+	else \
+		$(GTKWAVE) $(VCD_FILE) & \
+	fi
+
+clean:
+	rm -f $(SIM_BIN) $(LOG_FILE)
+
+distclean: clean
+	rm -f $(VCD_FILE) *.fst
+
+help:
+	@echo "Targets:"
+	@echo "  make          : Build and run simulation"
+	@echo "  make build    : Compile the testbench"
+	@echo "  make sim      : Run simulation and save log"
+	@echo "  make wave     : Run simulation and open waveform"
+	@echo "  make clean    : Remove simulation binary and log"
+	@echo "  make distclean: Also remove waveform files"

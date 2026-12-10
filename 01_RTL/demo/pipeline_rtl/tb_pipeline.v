@@ -1,5 +1,5 @@
 `timescale 1ns/1ns
-module tb_pipelin_std;
+module tb_pipeline;
     reg clk;
     reg rst;
     reg d;
@@ -45,7 +45,8 @@ module tb_pipelin_std;
     end
 
     always @(posedge clk) begin
-        $display("t=%0t | rst=%b d=%b | q1=%b q2=%b q3=%b q4=%b",
+        $display("t=%4t | rst=%b d=%b | q1=%b q2=%b q3=%b q4=%b",
                  $time, rst, d, q1, q2, q3, q4);
     end
 endmodule
+
