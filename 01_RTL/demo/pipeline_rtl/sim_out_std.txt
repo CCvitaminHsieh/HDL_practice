@@ -1,54 +1,54 @@
-[OK  ] t=6000 rst=1 d=0 | q1..q4=0000
-[OK  ] t=16000 rst=1 d=0 | q1..q4=0000
-[OK  ] t=26000 rst=1 d=0 | q1..q4=0000
-[OK  ] t=36000 rst=0 d=0 | q1..q4=0000
-[OK  ] t=46000 rst=0 d=1 | q1..q4=1000
-[OK  ] t=56000 rst=0 d=1 | q1..q4=1100
-[OK  ] t=66000 rst=0 d=0 | q1..q4=0110
-[OK  ] t=76000 rst=0 d=1 | q1..q4=1011
-[OK  ] t=86000 rst=0 d=0 | q1..q4=0101
-[OK  ] t=96000 rst=0 d=0 | q1..q4=0010
-[OK  ] t=106000 rst=0 d=0 | q1..q4=0001
-[OK  ] t=116000 rst=0 d=1 | q1..q4=1000
-[OK  ] t=126000 rst=0 d=1 | q1..q4=1100
-[OK  ] t=136000 rst=0 d=1 | q1..q4=1110
-[OK  ] t=146000 rst=0 d=0 | q1..q4=0111
-[OK  ] t=156000 rst=0 d=0 | q1..q4=0011
-[OK  ] t=166000 rst=0 d=1 | q1..q4=1001
-[OK  ] t=176000 rst=0 d=0 | q1..q4=0100
-[OK  ] t=186000 rst=0 d=0 | q1..q4=0010
-[OK  ] t=196000 rst=0 d=1 | q1..q4=1001
-[OK  ] t=206000 rst=0 d=0 | q1..q4=0100
-[OK  ] t=216000 rst=0 d=0 | q1..q4=0010
-[OK  ] t=226000 rst=0 d=1 | q1..q4=1001
-[OK  ] t=236000 rst=0 d=0 | q1..q4=0100
-[OK  ] t=246000 rst=0 d=0 | q1..q4=0010
-[OK  ] t=256000 rst=0 d=0 | q1..q4=0001
-[OK  ] t=266000 rst=0 d=1 | q1..q4=1000
-[OK  ] t=276000 rst=0 d=0 | q1..q4=0100
-[OK  ] t=286000 rst=0 d=1 | q1..q4=1010
-[OK  ] t=296000 rst=0 d=0 | q1..q4=0101
-[OK  ] t=306000 rst=0 d=1 | q1..q4=1010
-[OK  ] t=316000 rst=0 d=1 | q1..q4=1101
-[OK  ] t=326000 rst=0 d=1 | q1..q4=1110
-[OK  ] t=336000 rst=0 d=0 | q1..q4=0111
-[OK  ] t=346000 rst=0 d=0 | q1..q4=0011
-[OK  ] t=356000 rst=0 d=0 | q1..q4=0001
-[OK  ] t=366000 rst=0 d=1 | q1..q4=1000
-[OK  ] t=376000 rst=0 d=0 | q1..q4=0100
-[OK  ] t=386000 rst=0 d=1 | q1..q4=1010
-[OK  ] t=396000 rst=0 d=0 | q1..q4=0101
-[OK  ] t=406000 rst=0 d=1 | q1..q4=1010
-[OK  ] t=416000 rst=1 d=1 | q1..q4=0000
-[OK  ] t=426000 rst=1 d=1 | q1..q4=0000
-[OK  ] t=436000 rst=0 d=1 | q1..q4=1000
-[OK  ] t=446000 rst=0 d=0 | q1..q4=0100
-[OK  ] t=456000 rst=0 d=0 | q1..q4=0010
-[OK  ] t=466000 rst=0 d=0 | q1..q4=0001
-[OK  ] t=476000 rst=0 d=0 | q1..q4=0000
-[OK  ] t=486000 rst=0 d=0 | q1..q4=0000
+[OK  ] t=      6000 rst=1 d=0 | q1..q4=0000
+[OK  ] t=     16000 rst=1 d=0 | q1..q4=0000
+[OK  ] t=     26000 rst=1 d=0 | q1..q4=0000
+[OK  ] t=     36000 rst=0 d=0 | q1..q4=0000
+[OK  ] t=     46000 rst=0 d=1 | q1..q4=1000
+[OK  ] t=     56000 rst=0 d=1 | q1..q4=1100
+[OK  ] t=     66000 rst=0 d=0 | q1..q4=0110
+[OK  ] t=     76000 rst=0 d=1 | q1..q4=1011
+[OK  ] t=     86000 rst=0 d=0 | q1..q4=0101
+[OK  ] t=     96000 rst=0 d=0 | q1..q4=0010
+[OK  ] t=    106000 rst=0 d=0 | q1..q4=0001
+[OK  ] t=    116000 rst=0 d=1 | q1..q4=1000
+[OK  ] t=    126000 rst=0 d=1 | q1..q4=1100
+[OK  ] t=    136000 rst=0 d=1 | q1..q4=1110
+[OK  ] t=    146000 rst=0 d=0 | q1..q4=0111
+[OK  ] t=    156000 rst=0 d=0 | q1..q4=0011
+[OK  ] t=    166000 rst=0 d=1 | q1..q4=1001
+[OK  ] t=    176000 rst=0 d=0 | q1..q4=0100
+[OK  ] t=    186000 rst=0 d=0 | q1..q4=0010
+[OK  ] t=    196000 rst=0 d=1 | q1..q4=1001
+[OK  ] t=    206000 rst=0 d=0 | q1..q4=0100
+[OK  ] t=    216000 rst=0 d=0 | q1..q4=0010
+[OK  ] t=    226000 rst=0 d=1 | q1..q4=1001
+[OK  ] t=    236000 rst=0 d=0 | q1..q4=0100
+[OK  ] t=    246000 rst=0 d=0 | q1..q4=0010
+[OK  ] t=    256000 rst=0 d=0 | q1..q4=0001
+[OK  ] t=    266000 rst=0 d=1 | q1..q4=1000
+[OK  ] t=    276000 rst=0 d=0 | q1..q4=0100
+[OK  ] t=    286000 rst=0 d=1 | q1..q4=1010
+[OK  ] t=    296000 rst=0 d=0 | q1..q4=0101
+[OK  ] t=    306000 rst=0 d=1 | q1..q4=1010
+[OK  ] t=    316000 rst=0 d=1 | q1..q4=1101
+[OK  ] t=    326000 rst=0 d=1 | q1..q4=1110
+[OK  ] t=    336000 rst=0 d=0 | q1..q4=0111
+[OK  ] t=    346000 rst=0 d=0 | q1..q4=0011
+[OK  ] t=    356000 rst=0 d=0 | q1..q4=0001
+[OK  ] t=    366000 rst=0 d=1 | q1..q4=1000
+[OK  ] t=    376000 rst=0 d=0 | q1..q4=0100
+[OK  ] t=    386000 rst=0 d=1 | q1..q4=1010
+[OK  ] t=    396000 rst=0 d=0 | q1..q4=0101
+[OK  ] t=    406000 rst=0 d=1 | q1..q4=1010
+[OK  ] t=    416000 rst=1 d=1 | q1..q4=0000
+[OK  ] t=    426000 rst=1 d=1 | q1..q4=0000
+[OK  ] t=    436000 rst=0 d=1 | q1..q4=1000
+[OK  ] t=    446000 rst=0 d=0 | q1..q4=0100
+[OK  ] t=    456000 rst=0 d=0 | q1..q4=0010
+[OK  ] t=    466000 rst=0 d=0 | q1..q4=0001
+[OK  ] t=    476000 rst=0 d=0 | q1..q4=0000
+[OK  ] t=    486000 rst=0 d=0 | q1..q4=0000
 [PASS] Simulation finished with 0 mismatches.
 - tb_pipeline_std.v:86: Verilog $finish
 - S i m u l a t i o n   R e p o r t: Verilator 5.054 2026-11-01
-- Verilator: $finish at 495ns; walltime 0.001 s; speed 494.329 us/s
+- Verilator: $finish at 495ns; walltime 0.000 s; speed 0.000 s/s
 - Verilator: cpu 0.000 s on 1 threads; allocated 5 MB

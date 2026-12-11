@@ -107,7 +107,7 @@ module tb_pipeline_std;
                      $time, rst, d, q1, q2, q3, q4, exp_q1, exp_q2, exp_q3, exp_q4);
             err_cnt <= err_cnt + 1;
         end else begin
-            $display("[OK  ] t=%0t rst=%b d=%b | q1..q4=%b%b%b%b",
+            $display("[OK  ] t=%10t rst=%b d=%b | q1..q4=%b%b%b%b",
                      $time, rst, d, q1, q2, q3, q4);
         end
     end
