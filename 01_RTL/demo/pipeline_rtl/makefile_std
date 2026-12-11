@@ -9,8 +9,8 @@ VFLAGS     ?= --binary --timing --trace -Wall
 J_THREADS  ?= 4
 
 SIM_BIN    := obj_dir/V$(TOP)
-LOG_FILE   := sim_out.txt
-VCD_FILE   ?= sim_out.vcd
+LOG_FILE   := sim_out_std.txt
+VCD_FILE   ?= sim_out_std.vcd
 
 SURFER     ?= surfer
 GTKWAVE    ?= gtkwave
